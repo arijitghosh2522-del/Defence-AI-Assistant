@@ -1,0 +1,101 @@
+input,expected_output,test_type
+CCS,Cabinet Committee on Security,Exact match
+CNC,Contract Negotiation Committee,Exact match
+DAC,Defence Acquisition Council,Exact match
+DDP,Department of Defence Production,Exact match
+DIITM,Directorate of Industry Interface and Technology Management DRDO,Exact match
+DOFA,Defence Offsets Facilitation Agency,Exact match
+DOG,Defence Offset Guidelines,Exact match
+DOMW,Defence Offsets Management Wing,Exact match
+DPB,Defence Procurement Board,Exact match
+DPP,Defence Procurement Procedure,Exact match
+DPSU,Defence Public Sector Undertaking,Exact match
+DRDO,Defence Research and Development Organization,Exact match
+FDI,Foreign Direct Investment,Exact match
+IDS,Integrated Defence Staff,Exact match
+IOP,Indian Offset Partner,Exact match
+MOD,Ministry of Defence,Exact match
+MSME,"Medium, Small and Medium Enterprises",Exact match
+MTOT,Maintenance TOT,Exact match
+OEM,Original Equipment Manufacturer,Exact match
+OFB,Ordnance Factory Board,Exact match
+RFP,Request for Proposal,Exact match
+SA to RM,Scientific Advisor to Raksha Mantri,Exact match
+SCAPCHC,Service Capital Acquisition Categorization High Committee,Exact match
+TA,Technology Acquisition by DRDO,Exact match
+TAC,Technology Acquisition Committee,Exact match
+TEC,Technical Evaluation Committee,Exact match
+TOC,Technical Oversight Committee,Exact match
+TOEC,Technical Offsets Evaluation Committee,Exact match
+TOT,Transfer of Technology,Exact match
+IA,Indian Army,Exact match
+IAF,Indian Air Force,Exact match
+ICG,Indian Coast Guard,Exact match
+IN,Indian Navy,Exact match
+DAP,Defence Acquisition Procedure,Exact match
+DPM,Defence Procurement Manual,Exact match
+DGQA,Directorate General of Quality Assurance,Exact match
+HAL,Hindustan Aeronautics Limited,Exact match
+GoI,Government of India,Exact match
+HQ,Head Quarters,Exact match
+ccs,Cabinet Committee on Security,Lowercase test
+cnc,Contract Negotiation Committee,Lowercase test
+dac,Defence Acquisition Council,Lowercase test
+ddp,Department of Defence Production,Lowercase test
+diitm,Directorate of Industry Interface and Technology Management DRDO,Lowercase test
+dofa,Defence Offsets Facilitation Agency,Lowercase test
+dog,Defence Offset Guidelines,Lowercase test
+domw,Defence Offsets Management Wing,Lowercase test
+dpb,Defence Procurement Board,Lowercase test
+dpp,Defence Procurement Procedure,Lowercase test
+dpsu,Defence Public Sector Undertaking,Lowercase test
+drdo,Defence Research and Development Organization,Lowercase test
+fdi,Foreign Direct Investment,Lowercase test
+ids,Integrated Defence Staff,Lowercase test
+iop,Indian Offset Partner,Lowercase test
+mod,Ministry of Defence,Lowercase test
+msme,"Medium, Small and Medium Enterprises",Lowercase test
+mtot,Maintenance TOT,Lowercase test
+oem,Original Equipment Manufacturer,Lowercase test
+ofb,Ordnance Factory Board,Lowercase test
+rfp,Request for Proposal,Lowercase test
+sa to rm,Scientific Advisor to Raksha Mantri,Lowercase test
+scapchc,Service Capital Acquisition Categorization High Committee,Lowercase test
+ta,Technology Acquisition by DRDO,Lowercase test
+tac,Technology Acquisition Committee,Lowercase test
+tec,Technical Evaluation Committee,Lowercase test
+toc,Technical Oversight Committee,Lowercase test
+toec,Technical Offsets Evaluation Committee,Lowercase test
+tot,Transfer of Technology,Lowercase test
+ia,Indian Army,Lowercase test
+iaf,Indian Air Force,Lowercase test
+icg,Indian Coast Guard,Lowercase test
+in,Indian Navy,Lowercase test
+dap,Defence Acquisition Procedure,Lowercase test
+dpm,Defence Procurement Manual,Lowercase test
+dgqa,Directorate General of Quality Assurance,Lowercase test
+hal,Hindustan Aeronautics Limited,Lowercase test
+goi,Government of India,Lowercase test
+hq,Head Quarters,Lowercase test
+  CCS  ,Cabinet Committee on Security,Space handling test
+  CNC  ,Contract Negotiation Committee,Space handling test
+  DAC  ,Defence Acquisition Council,Space handling test
+  DDP  ,Department of Defence Production,Space handling test
+  DIITM  ,Directorate of Industry Interface and Technology Management DRDO,Space handling test
+  DOFA  ,Defence Offsets Facilitation Agency,Space handling test
+  DOG  ,Defence Offset Guidelines,Space handling test
+  DOMW  ,Defence Offsets Management Wing,Space handling test
+  DPB  ,Defence Procurement Board,Space handling test
+  DPP  ,Defence Procurement Procedure,Space handling test
+  DPSU  ,Defence Public Sector Undertaking,Space handling test
+  DRDO  ,Defence Research and Development Organization,Space handling test
+  FDI  ,Foreign Direct Investment,Space handling test
+  IDS  ,Integrated Defence Staff,Space handling test
+  IOP  ,Indian Offset Partner,Space handling test
+  MOD  ,Ministry of Defence,Space handling test
+  MSME  ,"Medium, Small and Medium Enterprises",Space handling test
+  MTOT  ,Maintenance TOT,Space handling test
+  OEM  ,Original Equipment Manufacturer,Space handling test
+  OFB  ,Ordnance Factory Board,Space handling test
+  RFP  ,Request for Proposal,Space handling test
+  SA to RM  ,Scientific Advisor to Raksha Mantri,Space handling test
