@@ -1,0 +1,19 @@
+
+DEFENCE AI ASSISTANT
+100-ITEM TEST EVALUATION REPORT
+
+Total Tests: 100
+Passed: 100
+Failed: 0
+Pass Rate: 100.0%
+
+TEST CATEGORIES:
+test_type
+Exact match            39
+Lowercase test         39
+Space handling test    22
+
+NOTE:
+These results evaluate acronym lookup consistency.
+They do not establish independent factual accuracy
+or overall AI model accuracy.

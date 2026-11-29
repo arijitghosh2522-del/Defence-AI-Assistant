@@ -1,0 +1,16 @@
+
+DEFENCE AI ASSISTANT - TEST REPORT
+
+Dataset Records: 39
+Duplicate Acronyms: 0
+Missing Values: 0
+
+Known Acronym Tests: 39
+Passed: 39
+Failed: 0
+
+Unknown Acronym Tests: 3
+Passed: 3
+Failed: 0
+
+Lookup Consistency: 100%
