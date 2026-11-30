@@ -44,3 +44,15 @@ Google FLAN-T5-Small is used as a pretrained model. It has not been fine-tuned f
 
 ## Disclaimer
 This project uses publicly available information and is developed for educational and research purposes only.
+
+## Offline Model
+
+The project uses Google FLAN-T5-Small.
+
+- Model: google/flan-t5-small
+- Model type: Pretrained Small Language Model
+- Local model folder: flan-t5-small-local
+- Offline loading tested using local_files_only=True.
+- The model is saved locally and can be loaded without downloading it again.
+
+Note: The model may generate inaccurate information. Verify all generated summaries against official sources.
